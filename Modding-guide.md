@@ -10,7 +10,7 @@ With Gunplay, you modify weapons by creating `Gunplay.GunPropDef` defs with the 
 ```
 
 ## Spinning animation
-Add the <spinner> to the def to add spinning animation to the weapon:
+Add the `<spinner>` tag to the def to add spinning animation to the weapon:
 ```xml
 <Gunplay.GunPropDef>
     <defName>Gun_Minigun</defName>
@@ -33,7 +33,7 @@ Add the <spinner> to the def to add spinning animation to the weapon:
 ```
 
 ## Bow animation
-Add the <bow> to the def to add bow draw/release animation to the weapon:
+Add the `<bow>` tag to the def to add bow draw/release animation to the weapon:
 ```xml
 <Gunplay.GunPropDef>
 	<defName>Bow_Great</defName>
