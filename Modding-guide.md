@@ -9,7 +9,7 @@ With Gunplay, you modify weapons by creating `Gunplay.GunPropDef` defs with the 
 </Gunplay.GunPropDef>
 ```
 
-## spinning animation
+## Spinning animation
 Add the <spinner> to the def to add spinning animation to the weapon:
 ```xml
 <Gunplay.GunPropDef>
@@ -32,7 +32,7 @@ Add the <spinner> to the def to add spinning animation to the weapon:
 </Gunplay.GunPropDef>
 ```
 
-## bow animation
+## Bow animation
 Add the <bow> to the def to add bow draw/release animation to the weapon:
 ```xml
 <Gunplay.GunPropDef>
@@ -51,7 +51,7 @@ Add the <bow> to the def to add bow draw/release animation to the weapon:
 </Gunplay.GunPropDef>
 ```
 
-## others
+## Others
 Some properties that could be XML patched, can also be specified in those defs, for convenience.
 ```xml
 <Gunplay.GunPropDef>
