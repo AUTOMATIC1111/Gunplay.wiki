@@ -9,6 +9,8 @@ With Gunplay, you modify weapons by creating `Gunplay.GunPropDef` defs with the 
 </Gunplay.GunPropDef>
 ```
 
+The game will ignore those defs if the user does not have the Gunplay mod, so you don't need to include any kind of logic to disable them.
+
 ## Spinning animation
 Add the `<spinner>` tag to the def to add spinning animation to the weapon:
 ```xml
