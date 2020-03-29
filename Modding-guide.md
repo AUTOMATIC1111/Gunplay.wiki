@@ -53,6 +53,29 @@ Add the `<bow>` tag to the def to add bow draw/release animation to the weapon:
 </Gunplay.GunPropDef>
 ```
 
+## Generic animation
+Add the `<primer>` tag to the def to add animation to the weapon. The animation will start when pawn starts aiming, and end when the weapon fires. After the weapon fires, the animation will play in reverse order to reach the first frame.
+```xml
+<Gunplay.GunPropDef>
+	<defName>Bow_Great</defName>
+	
+	<primer>
+		<!-- this is a list of GraphicData frames of the animation -->
+		<frames>
+			<li><texPath>MyMod/A-0</texPath><graphicClass>Graphic_Single</graphicClass></li>
+			<li><texPath>MyMod/A-1</texPath><graphicClass>Graphic_Single</graphicClass></li>
+			<li><texPath>MyMod/A-2</texPath><graphicClass>Graphic_Single</graphicClass></li>
+			<li><texPath>MyMod/A-3</texPath><graphicClass>Graphic_Single</graphicClass></li>
+			<li><texPath>MyMod/A-4</texPath><graphicClass>Graphic_Single</graphicClass></li>
+			<li><texPath>MyMod/A-5</texPath><graphicClass>Graphic_Single</graphicClass></li>
+		</frames>
+		
+		<!-- this is how many ticks it will take for reverse animation to finish; set to 0 disable reverse animation -->
+		<ticksToIdle>5</ticksToIdle>
+	</primer>
+</Gunplay.GunPropDef>
+```
+
 ## Others
 Some properties that could be XML patched, can also be specified in those defs, for convenience.
 ```xml
