@@ -96,5 +96,8 @@ Some properties that could be XML patched, can also be specified in those defs, 
 
         <!-- a <Gunplay.ProjectileImpactEffectDef> def that specifies which effects to play when the projectile hits, depending on the type of surface that was hit -->
         <projectileImpactEffect>arrow</projectileImpactEffect>
+
+       <!-- if true, do not alter speed of the projectile -->
+        <preserveSpeed>true</preserveSpeed>
 </Gunplay.GunPropDef>
 ```
